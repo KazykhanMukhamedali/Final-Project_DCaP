@@ -1,0 +1,9 @@
+# Install Apache Airflow FIRST, with its official constraints file (see README, section 4):
+#   pip install "apache-airflow==3.4.0" --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-3.4.0/constraints-<python-version>.txt"
+# then:
+#   pip install -r requirements.txt
+#   playwright install --with-deps chromium
+
+playwright>=1.45
+pandas>=2.1
+pytest>=8.0

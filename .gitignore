@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+airflow_home/
+data/raw/
+data/processed/
+data/debug/
+# data/output.db is committed on purpose (the assignment asks for it)
